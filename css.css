@@ -1,0 +1,53 @@
+.body{
+       background-image:url(body\ background1.jpg)
+}
+
+.mycontainer{
+       height:220px;
+       width:98%;
+       background-image:url(body\ background.jpg);
+       border-radius:50px;  
+       padding-top:20px;
+}
+
+.button{
+       height:180px;
+       width:200px;
+       border-radius:300px;
+       padding-right:0px;
+       background-color: rgb(141, 117, 226);
+       font-size:30px;
+       font-family:'Comic Sans MS';
+       font-style:bold;
+       border-width: 5px;
+       border-style: solid; 
+       border-color: black;
+}
+
+.emotionintro{
+       width:500px;
+       height:300px;
+       border-radius:40px;
+       background-color: rgb(146, 146, 144);
+}
+
+.card {
+    width: 350px;
+    height:550px;
+    background-color: #be8e66;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 20px auto; 
+    padding-top:10px;;
+}
+
+.card-image {
+    width: 95%;
+    height: 290px;
+    object-fit: cover; 
+    border-radius:10px;
+    border-color: black;
+    border-style: solid;;
+}
+
